@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "game": "MementoMori",
-  "master_version": "1794808449933",
-  "generated_at_utc": "2026-11-16T05:54:09.933000+00:00",
+  "master_version": "1796022664022",
+  "generated_at_utc": "2026-11-30T07:11:04.022000+00:00",
   "sources": {
     "CharacterMB": {
-      "sha256": "26e6a3b3a5953435242b5a37a5c49696fb5584feacd6564a92788c4a8df1a0ba",
-      "record_count": 138
+      "sha256": "04b46caf7d118c9961e6ca0c82fc052b3a0f8357f8fc190936ce64b80d90cde4",
+      "record_count": 139
     },
     "SpecialIconItemMB": {
       "sha256": "6fe1c9e9ba51fd8541af57bbbed595f57a39a4abc78831fe4b492592b52fa2d1",
@@ -151,7 +151,8 @@
     154,
     155,
     156,
-    157
+    157,
+    158
   ],
   "special_player_icons_record_format": [
     "special_icon_item_id",
